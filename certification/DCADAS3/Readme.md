@@ -1,4 +1,4 @@
-# Databrics Certificed Associated Developer Apache Spark 3 (Scala)
+# Databricks Certified Associate Developer Apache Spark 3 (Scala) DCADAS3
 
 ## Dataframe API (72%)
 
