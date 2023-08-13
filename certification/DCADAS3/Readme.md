@@ -3,3 +3,5 @@
 ## Dataframe API (72%)
 
 ### Column manipulation (select, drop, remame)
+
+#### [Column Subsetting](Column-subsetting)
